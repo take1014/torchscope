@@ -1,0 +1,23 @@
+name: torchscope
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+
+  # Core runtime
+  - pytorch>=2.4
+  # Change this if the local NVIDIA driver does not support CUDA 12.4.
+  - pytorch-cuda=12.4
+  - numpy
+
+  # HTML report generation
+  - jinja2
+
+  # Developer tooling
+  - pytest
+  - ruff
+  - mypy
+  - ipython
